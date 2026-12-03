@@ -818,3 +818,29 @@ footer {
   .gallery { grid-template-columns: 1fr; }
   .gallery img { max-height: 520px; }
 }
+
+/* Fix gallery visibility */
+#portfolio.reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+}
+
+.gallery .portfolio-image {
+    opacity: 1;
+    visibility: visible;
+    display: block;
+}
+
+@media (max-width: 800px) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .portfolio-image:hover {
+        transform: none;
+        opacity: 1;
+    }
+}
